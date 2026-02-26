@@ -1,0 +1,1 @@
+A system which gives an advice on all contracts. Connected to the financial account

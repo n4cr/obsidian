@@ -1,0 +1,1 @@
+1. Any Vacature that is open and from before July 2024 can be Cancelled.

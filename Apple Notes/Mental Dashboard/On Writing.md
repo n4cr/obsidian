@@ -1,0 +1,3 @@
+I’ve never been a good writer. I always find it quite difficult to put the words on the paper. And AI has now helped me a lot to get away with it. But the more I use AI, the more I catch myself running away from writing. As a result, I run away from thinking. I recently read a quote of Leslie Lamport from the essay written by Paul Graham about writing:
+ If you’re thinking without writing, you only think you are thinking.
+ Paul, talks about how important it is to write in order to think clearly. And he points out that in a world filled with AI slop, knowing how to write is not a necessity but a choice. Like when you choose to go to the gym to get strong rather than because of your job.   In this world, you choose to be smart, or not.

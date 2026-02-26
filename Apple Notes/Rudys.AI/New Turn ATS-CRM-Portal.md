@@ -1,0 +1,2 @@
+- Write a proposal to Dick about the future collaboration
+- Move the application to FastAPI, SQLModel, React

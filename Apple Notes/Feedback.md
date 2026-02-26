@@ -1,0 +1,2 @@
+- Diagram end to end how agents work and what agents and tools they use
+- Review the the plan against the refinement

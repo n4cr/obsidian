@@ -1,0 +1,7 @@
+- [ ] Implement the feedback of Geerte in the CV generation
+- [ ] Need to run the 100 questions through Dify and prepare an answer dataset
+- [ ] Run Migrations for both workflows and update the users.
+- [ ] Kick off the dev process
+- [ ] Ask for Access to 
+- [x] Complete n8n workflow for Second interview (DONE)
+- [x] Book appointment with Tuen (DONE)

@@ -1,0 +1,2 @@
+- Fix payments
+- Fix uploaded image context

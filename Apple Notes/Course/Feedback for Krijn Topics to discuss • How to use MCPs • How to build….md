@@ -1,0 +1,1 @@
+Feedback for Krijn Topics to discuss: • How to use MCPs • How to build stuff

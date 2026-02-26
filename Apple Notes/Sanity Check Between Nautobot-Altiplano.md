@@ -1,0 +1,10 @@
+- Sanity Check Between Nautobot/Altiplano
+- Sync Existing OLT to Altiplano
+- Sync New WSO
+- Provision OLT
+	- Sync Altiplano
+	- Sync OLT Manager
+	- Progress Monitoring and Report
+	- Error Handling
+- Management Network Cluster
+	- Possibility to have deeper automations from Nautobot to the Network devices

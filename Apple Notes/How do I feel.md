@@ -1,0 +1,5 @@
+I never talk about my feelings. Nor do I ever think about them. The fears, the sadnesses, the regrets. I’ve been always saying, I should have no regrets. I should live my life in a way I wouldn’t regret anything. And I claim I have no regrets. But that’s a lie. There are things I know I will regret. And perhaps those are the most important ones. 
+
+I didn’t see my grandmother before she died. I loved her. I miss her. I spend so much time with her when I was small. It really pains me writing these lines. Because I never go there. I suppress the feelings. 
+
+It just came to my attention that I run away from myself. And get myself busy. This is ROOT CAUSE. I always try to break down the problems to understand them. This is the most important one. Make me breath deeply. Because I’m afraid I will discover myself. The real imposter I have always known.

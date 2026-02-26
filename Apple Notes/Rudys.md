@@ -1,0 +1,1 @@
+- Allow resizing the sidebars

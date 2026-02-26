@@ -1,0 +1,4 @@
+- Show insights in a tab or a page 
+- In the demo maker show the pages next to each other
+- Allow uploading the screenshot of the mother page
+- Add it to the top

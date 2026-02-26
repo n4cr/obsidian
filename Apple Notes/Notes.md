@@ -1,0 +1,1 @@
+This is why I think that I should start typing using the keyboard because this may help me write a lot faster and give me a really new way to articulate myself. Currently I am very slow on it and I think it will still take some time for me to get really used to this system

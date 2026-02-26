@@ -1,0 +1,3 @@
+- Get the dump of yesterday and the day before that
+- Load each dump in a dataframe
+- Explode it

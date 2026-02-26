@@ -1,0 +1,1 @@
+Why are many people worried losing their job to AI? Because they do knowledge work.

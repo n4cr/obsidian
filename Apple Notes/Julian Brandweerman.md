@@ -1,0 +1,1 @@
+Julian still needs to wait to become 51. When he finally becomes 51 the telephone rings and he hears that there is a fire. And then they go with all the fireman clothes and rush to to turn off the fire.

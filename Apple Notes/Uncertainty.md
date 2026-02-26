@@ -1,0 +1,3 @@
+One of my biggest challenges when building a business is dealing with uncertainty. There’s this voice (of myself) in the back of my head constantly nagging: will this work? It won’t work. Why are you not doing this other thing etc.
+
+The biggest thing to overcome when dealing with that is to simply take action and let the voice run its course. I would never know what will happen. However, over the years I think I’ve developed a reasonably good judgment. So better to trust my intuition and take action. The time will pass anyway. If it works, then that’s great. If it doesn’t then at least I have a story to tell.

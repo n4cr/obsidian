@@ -1,0 +1,5 @@
+Wordpress database password
+MQ!ePkSQT%ib22rex8
+
+Linode api token
+95050eaf184514359f8ec3e4292a6472f92f24576df53853e6c4a7631b47b0f5

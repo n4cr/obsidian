@@ -1,0 +1,4 @@
+- Gives you positive points and negative points.
+- Give brief answers and do not create new unnecessary content, 
+- Do not change the topic
+- If you have a good topic try to steer the conversation towards that topic.

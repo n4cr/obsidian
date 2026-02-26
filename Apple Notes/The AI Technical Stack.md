@@ -1,0 +1,1 @@
+As the cost of building software is dropping massively
